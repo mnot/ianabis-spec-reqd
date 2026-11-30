@@ -3,7 +3,7 @@
 
 
 Network Working Group                                      M. Nottingham
-Internet-Draft                                             November 2026
+Internet-Draft                                          30 November 2026
 Intended status: Best Current Practice                                  
 Expires: 3 June 2027
 
@@ -41,7 +41,7 @@ Status of This Memo
    time.  It is inappropriate to use Internet-Drafts as reference
    material or to cite them other than as "work in progress."
 
-   This Internet-Draft will expire on 5 May 2027.
+   This Internet-Draft will expire on 3 June 2027.
 
 Copyright Notice
 
