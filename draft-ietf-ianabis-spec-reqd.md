@@ -1,7 +1,7 @@
 ---
 title: Specification Required Sub-Policies
 abbrev:
-docname: draft-nottingham-ianabis-spec-reqd-latest
+docname: draft-ietf-ianabis-spec-reqd-latest
 date: draft-ietf-ianabis-spec-reqd-date
 category: bcp
 
