@@ -68,6 +68,7 @@ Table of Contents
      4.1.  Specification Required (Standards)
      4.2.  Specification Required (Community)
      4.3.  Specification Required (Permissive)
+     4.4.  Specification Required (Faceted)
    5.  IANA Considerations
    6.  Security Considerations
    7.  References
@@ -174,8 +175,8 @@ Table of Contents
    The Expert(s) determine this on a case-by-case basis, using any
    guidance available in the document(s) establishing the registry.
 
-   The establishing document and/or Expert(s) MAY define additional
-   guidance and criteria for managing the name space of the registry.
+   When the sub-policy is adopted (Section 2) additional guidance and
+   criteria for managing the name space of the registry can be defined.
 
 4.  Specification Required Sub-Policies
 
@@ -207,12 +208,13 @@ Table of Contents
    even if they charge for access to the specification.  However, such
    organizations MUST provide a free copy to the Expert(s) for review.
 
-   Documents establishing registries with this sub-policy (or those that
-   inherit it) may narrow the standards-related organisations eligible
-   for registration.  Exceptionally, an Expert MAY refuse a registration
-   from an organisation that they deem to lack authority for the purpose
-   of the registry.  Like all Expert decisions, this can be appealed to
-   the IESG.
+   When this sub-policy is adopted (Section 2), the standards-related
+   organisations eligible for registration MAY be narrowed.
+
+   Exceptionally, an Expert MAY refuse a registration from an
+   organisation that they deem to lack authority for the purpose of the
+   registry.  Like all Expert decisions, this can be appealed to the
+   IESG.
 
    Registrations under this sub-policy are also subject to Section 3.
 
@@ -300,6 +302,36 @@ Table of Contents
    allocation.
 
    Registrations under this sub-policy are also subject to Section 3.
+
+4.4.  Specification Required (Faceted)
+
+   The "Faceted" sub-policy of Specification Required is appropriate for
+   registries with human-readable values, where the need for
+   completeness needs to be balanced with the need to reserve common or
+   desirable terms for appropriate uses.
+
+   When this sub-policy is in effect, the source of the registration
+   request determines the constraints upon it.
+
+   A request that qualifies under the Standards sub-policy (Section 4.1)
+   is able to register any value, so long as it is valid according to
+   the other requirements of the establishing document(s).
+
+   A request that qualifies under the Community (Section 4.2) or
+   Permissive (Section 4.3) sub-policy can be registered within
+   syntactic constraints defined for them.
+
+   When the sub-policy is adopted (Section 2), the syntactic constraints
+   for each source should be defined.  Additional requirements or
+   constraints (including disallowing some sources) can also be
+   specified.
+
+   For example, upon adopting this sub-policy, a registry might require
+   Community-sourced registrations to be prefixed with "community." and,
+   might disallow Permissive registrations.
+
+   Or, a registry might allow Community-sourced registrations to occur
+   without a prefix, but require one for Permissive registrations.
 
 5.  IANA Considerations
 
