@@ -75,7 +75,7 @@ Unless the document(s) establishing the registry provide otherwise, a registrati
 
 {{Section 4.6 of I-D.ietf-ianabis-rfc8126bis}} also requires a request's specification to be "in sufficient detail so that interoperability between independent implementations is possible." The Expert(s) determine this on a case-by-case basis, using any guidance available in the document(s) establishing the registry.
 
-The establishing document and/or Expert(s) MAY define additional guidance and criteria for managing the name space of the registry.
+When the sub-policy is adopted ({{adopt}}) additional guidance and criteria for managing the name space of the registry can be defined.
 
 
 # Specification Required Sub-Policies {#subpolicies}
@@ -92,7 +92,9 @@ Likewise, specifications from recognized organizations do not qualify for regist
 
 Organizations that appear in the "IESG-Recognized Standards-Related Organizations" registry are assumed to have met the "permanent and readily available" requirement for the purposes of this sub-policy, even if they charge for access to the specification. However, such organizations MUST provide a free copy to the Expert(s) for review.
 
-Documents establishing registries with this sub-policy (or those that inherit it) may narrow the standards-related organisations eligible for registration. Exceptionally, an Expert MAY refuse a registration from an organisation that they deem to lack authority for the purpose of the registry. Like all Expert decisions, this can be appealed to the IESG.
+When this sub-policy is adopted ({{adopt}}), the standards-related organisations eligible for registration MAY be narrowed.
+
+Exceptionally, an Expert MAY refuse a registration from an organisation that they deem to lack authority for the purpose of the registry. Like all Expert decisions, this can be appealed to the IESG.
 
 Registrations under this sub-policy are also subject to {{common}}.
 
