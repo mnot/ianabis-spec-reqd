@@ -120,6 +120,7 @@ Community specifications are not eligible for early allocation. Early allocation
 
 Registrations under this sub-policy are also subject to {{common}}.
 
+
 ## Specification Required (Permissive) {#sp-permissive}
 
 The "Permissive" sub-policy of Specification Required explicitly allows registration of a specification, regardless of who publishes it, provided that it meets the requirements of {{Section 4.6 of I-D.ietf-ianabis-rfc8126bis}} and {{common}}. Specifications published in the following ways can qualify, among others:
@@ -133,6 +134,24 @@ This sub-policy is appropriate for extension points that want to encourage proli
 When this sub-policy is in effect, only registrations that qualify under the Standards sub-policy ({{sp-standards}}) are eligible for early allocation.
 
 Registrations under this sub-policy are also subject to {{common}}.
+
+
+## Specification Required (Faceted) {#sp-facet}
+
+The "Faceted" sub-policy of Specification Required is appropriate for registries with human-readable values, where the need for completeness needs to be balanced with the need to reserve common or desirable terms for appropriate uses.
+
+When this sub-policy is in effect, the source of the registration request determines the constraints upon it.
+
+A request that qualifies under the Standards sub-policy ({{sp-standards}}) is able to register any value, so long as it is valid according to the other requirements of the establishing document(s).
+
+A request that qualifies under the Community ({{sp-community}}) or Permissive ({{sp-permissive}}) sub-policy can be registered within syntactic constraints defined for them.
+
+When the sub-policy is adopted ({{adopt}}), the syntactic constraints for each source should be defined. Additional requirements or constraints (including disallowing some sources) can also be specified.
+
+For example, upon adopting this sub-policy, a registry might require Community-sourced registrations to be prefixed with "community." and, might disallow Permissive registrations.
+
+Or, a registry might allow Community-sourced registrations to occur without a prefix, but require one for Permissive registrations.
+
 
 # IANA Considerations
 
