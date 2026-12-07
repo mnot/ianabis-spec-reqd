@@ -29,7 +29,7 @@ author:
 
 --- abstract
 
-This document defines sub-policies that refine the Specification Required registry policy in RFC 8126.
+This document defines sub-policies that refine the Specification Required registry policy in RFC 8126. The are opt-in for new and existing registries.
 
 --- middle
 
@@ -48,11 +48,19 @@ While this text offers improved clarity over the currently in-force guidance, it
 
 At the same time, "permanent and readily available" is now arguably achievable for even the most ephemeral resource, thanks to cheap perpetual Web hosting (e.g., on GitHub) and archiving services (such as archive.org).
 
-{{subpolicies}} suggests sub-policies of the Specification Required policy, with the aim of clarifying these situations.
+{{subpolicies}} defines sub-policies of the Specification Required policy, suitable for adoption by new and existing registries; see {{adopt}}.
 
 ## Notational Conventions
 
 {::boilerplate bcp14-tagged}
+
+# Adopting a Sub-Policy {#adopt}
+
+The sub-policies defined by this document are a convenience for those defining and administrating registries; adoption of a sub-policy is optional. They are only intended for use with a registry whose defined policy is Specification Required {{I-D.ietf-ianabis-rfc8126bis}}.
+
+Newly defined registries can specify a sub-policy in the establishing document.
+
+Existing registries can adopt a sub-policy through a recorded IESG action. Typically, this will be coordinated with at least the relevant Expert(s).
 
 
 # Common Requirements {#common}
