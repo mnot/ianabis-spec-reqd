@@ -56,7 +56,7 @@ At the same time, "permanent and readily available" is now arguably achievable f
 
 # Adopting a Sub-Policy {#adopt}
 
-The sub-policies defined by this document are a convenience for those defining and administrating registries; adoption of a sub-policy is optional. They are only intended for use with a registry whose defined policy is Specification Required {{I-D.ietf-ianabis-rfc8126bis}}.
+For a sub-policy to take effect, a given registry needs to opt into its use; there is no default sub-policy, as existing registries may have already established relevant practices. Sub-policies are only intended for use with a registry whose defined policy is Specification Required {{I-D.ietf-ianabis-rfc8126bis}}.
 
 Newly defined registries can specify a sub-policy in the establishing document.
 
@@ -65,26 +65,20 @@ Existing registries can adopt a sub-policy through a recorded IESG action. Typic
 
 # Common Requirements {#common}
 
-This section applies to registrations under any of the sub-policies in {{subpolicies}}. The Expert(s) determine whether the registration itself is appropriate for the registry, using any guidance available in the document(s) establishing it.
+This section applies to registrations under any of the sub-policies in {{subpolicies}}. The Expert(s) can refuse a registration on any of these grounds, even where the cited specification qualifies under the applicable sub-policy.
 
-The Expert(s) determine whether the use case addressed by the specification uses the registry's extension point as it was intended to be used.
+If there is guidance in the document(s) establishing the registry regarding what the purpose or appropriate use of the registry is, a registration request MUST comply with it, in the judgement of the Expert(s).
 
 Unless the document(s) establishing the registry provide otherwise, a registration request MUST come from the change controller of the cited specification, or from a party acting on its behalf.
 
-{{Section 4.6 of I-D.ietf-ianabis-rfc8126bis}} requires a specification to be "permanent and readily available." To qualify, a specification MUST be freely available to the public, except as provided in {{sp-standards}}, and SHOULD NOT be able to be made or kept unavailable by the action or inaction of a single person. This precludes, for example, personal Web sites and personal GitHub repositories as suitable specification references, but MAY permit those operated by groups of people. Note that this requirement only applies to provision of the specification, not authorship.
+{{Section 4.6 of I-D.ietf-ianabis-rfc8126bis}} requires a request's specification to be "permanent and readily available." To qualify, a specification MUST be freely available to the public, except as provided in {{sp-standards}}, and SHOULD NOT be able to be made or kept unavailable by the action or inaction of a single person. This precludes, for example, personal Web sites and personal GitHub repositories as suitable specification references, but MAY permit those operated by groups of people. Note that this requirement only applies to provision of the specification, not authorship.
 
-{{Section 4.6 of I-D.ietf-ianabis-rfc8126bis}} also requires a specification to be "in sufficient detail so that interoperability between independent implementations is possible." The Expert(s) determine this on a case-by-case basis, using any guidance available in the document(s) establishing the registry.
+{{Section 4.6 of I-D.ietf-ianabis-rfc8126bis}} also requires a request's specification to be "in sufficient detail so that interoperability between independent implementations is possible." The Expert(s) determine this on a case-by-case basis, using any guidance available in the document(s) establishing the registry.
 
-The Expert(s) MAY define additional guidance and criteria for managing the name space of the registry. Where a registry's values are human-readable, that guidance SHOULD address whether a requested value is appropriate to the use case it describes; a value more generic than its specification warrants can mislead users, and can consume a term that later efforts will need.
-
-The Expert(s) can refuse a registration on any of these grounds, even where the cited specification qualifies under the applicable sub-policy.
+The establishing document and/or Expert(s) MAY define additional guidance and criteria for managing the name space of the registry.
 
 
 # Specification Required Sub-Policies {#subpolicies}
-
-For a sub-policy to take effect, a given registry needs to opt into its use; note that there is no default, as existing registries may have already established relevant practices.
-
-Documents that define new registries and redefine existing ones can explicitly nominate a sub-policy. However, such action is not necessary; in consultation with the relevant Expert(s), the IESG may deem a registry to be covered by a sub-policy.
 
 ## Specification Required (Standards) {#sp-standards}
 
