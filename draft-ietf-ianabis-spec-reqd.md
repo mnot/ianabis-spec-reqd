@@ -84,13 +84,15 @@ The establishing document and/or Expert(s) MAY define additional guidance and cr
 
 The "Standards" sub-policy of Specification Required adds a requirement that the cited specification(s) MUST be under the control of and published by an organization listed in the "IESG-Recognized Standards-Related Organizations" registry described in {{Section 3.2 of !I-D.ietf-ianabis-rfc7120bis}}.
 
-This sub-policy is appropriate for managing extension points that require careful coordination and thoughtful design.
+This sub-policy is appropriate for managing extension points that require careful coordination and thoughtful design, at the potential expense of completeness (due to unauthorised use).
 
-This sub-policy explicitly precludes registrations using Internet-Drafts as the basis of a registration. However, IETF efforts are still eligible for early allocation, per {{I-D.ietf-ianabis-rfc7120bis}}.
+It explicitly precludes registrations using Internet-Drafts as the basis of a registration. However, IETF efforts are still eligible for early allocation, per {{I-D.ietf-ianabis-rfc7120bis}}.
 
 Likewise, specifications from recognized organizations do not qualify for registration until they have completed the relevant approval processes in those organizations. However, preliminary and in-progress specifications might qualify for early allocation, per {{I-D.ietf-ianabis-rfc7120bis}}.
 
 Organizations that appear in the "IESG-Recognized Standards-Related Organizations" registry are assumed to have met the "permanent and readily available" requirement for the purposes of this sub-policy, even if they charge for access to the specification. However, such organizations MUST provide a free copy to the Expert(s) for review.
+
+Documents establishing registries with this sub-policy (or those that inherit it) may narrow the standards-related organisations eligible for registration. Exceptionally, an Expert MAY refuse a registration from an organisation that they deem to lack authority for the purpose of the registry. Like all Expert decisions, this can be appealed to the IESG.
 
 Registrations under this sub-policy are also subject to {{common}}.
 
