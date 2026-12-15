@@ -1,6 +1,6 @@
 {
   "magic": "E!vIA5L86J2I",
-  "timestamp": "2026-12-13T10:57:44.696974+00:00",
+  "timestamp": "2026-12-15T17:46:02.253507+00:00",
   "repo": "mnot/ianabis-spec-reqd",
   "labels": [
     {
@@ -216,5 +216,34 @@
       "comments": []
     }
   ],
-  "pulls": []
+  "pulls": [
+    {
+      "number": 11,
+      "id": "PR_kwDOWCAHNc8AAAABW_gn8g",
+      "title": "Reshape 'Faceted' into advice on combining sub-policies",
+      "url": "https://github.com/mnot/ianabis-spec-reqd/pull/11",
+      "state": "MERGED",
+      "author": "mnot",
+      "authorAssociation": "OWNER",
+      "assignees": [],
+      "labels": [],
+      "body": "Removes the \"Faceted\" sub-policy. Dividing a name space into parts that each get their own policy is a pattern that sub-policies can be applied in, so it fits better as advice than as a sub-policy.\n\nThe new section, \"Using Sub-Policies in Combination\", follows the sub-policies and is explicitly advisory. It covers:\n\n* Problems with human-readable values: scarcity of short or common values, land rushes, and generic values borrowing authority.\n* How a registry can divide its name space into parts, each with its own policy, with media type registration trees as an example.\n* What a document or IESG action that does this needs to specify.\n\nThe introduction now links to it. Existing section numbers are unchanged, because the new section comes after the sub-policies.\n\nThis PR is AI-generated. Claude Code drafted it in an interactive session in which the author set the direction and reviewed and reworded the prose step by step.\n\n\ud83e\udd16 Generated with [Claude Code](https://claude.com/claude-code)\n",
+      "createdAt": "2026-12-15T06:48:27Z",
+      "updatedAt": "2026-12-15T06:51:04Z",
+      "baseRepository": "mnot/ianabis-spec-reqd",
+      "baseRefName": "main",
+      "baseRefOid": "6935f2fe88551433262a5a0c3175e44f79180b8c",
+      "headRepository": "mnot/ianabis-spec-reqd",
+      "headRefName": "claude/faceted-subpolicy-reshape-f5a1d9",
+      "headRefOid": "e29a1a59f1e59b227c5350ab2593d1ebd28b0482",
+      "closedAt": "2026-12-15T06:51:02Z",
+      "mergedAt": "2026-12-15T06:51:02Z",
+      "mergedBy": "mnot",
+      "mergeCommit": {
+        "oid": "37d6a3801e31ee1bd8185f27f7637f865d1a7850"
+      },
+      "comments": [],
+      "reviews": []
+    }
+  ]
 }
