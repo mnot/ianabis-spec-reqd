@@ -3,9 +3,9 @@
 
 
 Network Working Group                                      M. Nottingham
-Internet-Draft                                           7 December 2026
+Internet-Draft                                          15 December 2026
 Intended status: Best Current Practice                                  
-Expires: 10 June 2027
+Expires: 18 June 2027
 
 
                   Specification Required Sub-Policies
@@ -42,7 +42,7 @@ Status of This Memo
    time.  It is inappropriate to use Internet-Drafts as reference
    material or to cite them other than as "work in progress."
 
-   This Internet-Draft will expire on 10 June 2027.
+   This Internet-Draft will expire on 18 June 2027.
 
 Copyright Notice
 
@@ -168,6 +168,13 @@ Table of Contents
    repositories as suitable specification references, but MAY permit
    those operated by groups of people.  Note that this requirement only
    applies to provision of the specification, not authorship.
+
+   A reference MUST also be stable: changes to the content at the cited
+   reference MUST be backwards compatible, meaning that implementations
+   conforming to the earlier text continue to interoperate.  A reference
+   to a moving target, such as an unversioned "latest" document or the
+   head of a repository branch, qualifies only if the specification
+   states that commitment.
 
    Section 4.6 of [I-D.ietf-ianabis-rfc8126bis] also requires a
    request's specification to be "in sufficient detail so that
