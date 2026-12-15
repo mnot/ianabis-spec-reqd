@@ -73,6 +73,8 @@ Unless the document(s) establishing the registry provide otherwise, a registrati
 
 {{Section 4.6 of I-D.ietf-ianabis-rfc8126bis}} requires a request's specification to be "permanent and readily available." To qualify, a specification MUST be freely available to the public, except as provided in {{sp-standards}}, and SHOULD NOT be able to be made or kept unavailable by the action or inaction of a single person. This precludes, for example, personal Web sites and personal GitHub repositories as suitable specification references, but MAY permit those operated by groups of people. Note that this requirement only applies to provision of the specification, not authorship.
 
+A reference MUST also be stable: changes to the content at the cited reference MUST be backwards compatible, meaning that implementations conforming to the earlier text continue to interoperate. A reference to a moving target, such as an unversioned "latest" document or the head of a repository branch, qualifies only if the specification states that commitment.
+
 {{Section 4.6 of I-D.ietf-ianabis-rfc8126bis}} also requires a request's specification to be "in sufficient detail so that interoperability between independent implementations is possible." The Expert(s) determine this on a case-by-case basis, using any guidance available in the document(s) establishing the registry.
 
 When the sub-policy is adopted ({{adopt}}) additional guidance and criteria for managing the name space of the registry can be defined.
