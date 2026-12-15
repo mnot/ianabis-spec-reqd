@@ -48,7 +48,7 @@ While this text offers improved clarity over the currently in-force guidance, it
 
 At the same time, "permanent and readily available" is now arguably achievable for even the most ephemeral resource, thanks to cheap perpetual Web hosting (e.g., on GitHub) and archiving services (such as archive.org).
 
-{{subpolicies}} defines sub-policies of the Specification Required policy, suitable for adoption by new and existing registries; see {{adopt}}.
+{{subpolicies}} defines sub-policies of the Specification Required policy, suitable for adoption by new and existing registries; see {{adopt}}. A registry can also apply different sub-policies to different parts of its name space; see {{combine}}.
 
 ## Notational Conventions
 
@@ -140,21 +140,21 @@ When this sub-policy is in effect, only registrations that qualify under the Sta
 Registrations under this sub-policy are also subject to {{common}}.
 
 
-## Specification Required (Faceted) {#sp-facet}
+# Using Sub-Policies in Combination {#combine}
 
-The "Faceted" sub-policy of Specification Required is appropriate for registries with human-readable values, where the need for completeness needs to be balanced with the need to reserve common or desirable terms for appropriate uses.
+This section is advisory; it does not define another sub-policy.
 
-When this sub-policy is in effect, the source of the registration request determines the constraints upon it.
+When a registry's values are human-readable, several problems can emerge, because some are more valuable than others. A short or common value, once registered for a narrow purpose, is unavailable to everyone else. Desirable values also attract land rushes, because registrants have an incentive to grab them early, whether or not they have a use for them yet. And a generic value sounds official, so a narrow use can borrow authority from the name alone. A single sub-policy is often inadequate to address these problems, and places additional pressure on the Expert(s).
 
-A request that qualifies under the Standards sub-policy ({{sp-standards}}) is able to register any value, so long as it is valid according to the other requirements of the establishing document(s).
+A registry can avoid relying on a single sub-policy by dividing its name space into parts, each with its own policy, where the part is evident from the value itself (through a prefix, say, or its place in a hierarchy). Values with no marker are subject to the strictest policy, typically Standards ({{sp-standards}}), so that a bare value tells readers it was held to that policy. Prefixed parts can then use Community ({{sp-community}}), Permissive ({{sp-permissive}}), or a policy outside this document, with the prefix scoping each value to its registrant so that it does not consume a generic name. Media type registration trees {{?RFC6838}} are an example of this approach.
 
-A request that qualifies under the Community ({{sp-community}}) or Permissive ({{sp-permissive}}) sub-policy can be registered within syntactic constraints defined for them.
+For example, a registry might apply Standards to unprefixed values, Community to values prefixed with "community.", and Expert Review to values prefixed with "vendor.", disallowing Permissive registrations altogether.
 
-When the sub-policy is adopted ({{adopt}}), the syntactic constraints for each source should be defined. Additional requirements or constraints (including disallowing some sources) can also be specified.
+A document or IESG action that divides a registry in this way needs to specify:
 
-For example, upon adopting this sub-policy, a registry might require Community-sourced registrations to be prefixed with "community." and, might disallow Permissive registrations.
-
-Or, a registry might allow Community-sourced registrations to occur without a prefix, but require one for Permissive registrations.
+* How the part a value belongs to is recognised (for example, the prefix, and the syntax allowed after it)
+* The policy that applies to each part, and any part that is closed to registration
+* Whether a registrant can later register the equivalent value in another part (for example, without its prefix once the specification is standardised), and what happens to the original registration
 
 
 # IANA Considerations
